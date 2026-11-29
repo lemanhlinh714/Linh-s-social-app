@@ -2036,6 +2036,11 @@ msgstr "Automated account"
 msgid "Automatic"
 msgstr "Automatic"
 
+#: src/screens/Settings/ContentAndMediaSettings.tsx:126
+#: src/screens/Settings/ContentAndMediaSettings.tsx:132
+msgid "Automatically translate posts to Vietnamese"
+msgstr "Automatically translate posts to Vietnamese"
+
 #: src/screens/Settings/AccountSettings.tsx:155
 #: src/screens/Settings/AccountSettings.tsx:158
 msgid "Automation label"
@@ -2046,8 +2051,8 @@ msgstr "Automation label"
 msgid "Automation Label"
 msgstr "Automation Label"
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:118
-#: src/screens/Settings/ContentAndMediaSettings.tsx:124
+#: src/screens/Settings/ContentAndMediaSettings.tsx:140
+#: src/screens/Settings/ContentAndMediaSettings.tsx:146
 msgid "Autoplay videos and GIFs"
 msgstr ""
 
@@ -2631,7 +2636,7 @@ msgstr ""
 msgid "cats dogs"
 msgstr "cats dogs"
 
-#: src/components/Post/Translated/index.tsx:436
+#: src/components/Post/Translated/index.tsx:458
 #: src/screens/Settings/components/Email2FAToggle.tsx:31
 msgid "Change"
 msgstr ""
@@ -2681,7 +2686,7 @@ msgstr ""
 msgid "Change report reason"
 msgstr ""
 
-#: src/components/Post/Translated/index.tsx:421
+#: src/components/Post/Translated/index.tsx:443
 msgid "Change the source language"
 msgstr "Change the source language"
 
@@ -3278,7 +3283,7 @@ msgstr ""
 msgid "Contacts removed"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:53
+#: src/screens/Settings/ContentAndMediaSettings.tsx:60
 msgid "Content & Media"
 msgstr ""
 
@@ -4636,13 +4641,13 @@ msgstr ""
 msgid "Enable this source only"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:134
-#: src/screens/Settings/ContentAndMediaSettings.tsx:148
+#: src/screens/Settings/ContentAndMediaSettings.tsx:156
+#: src/screens/Settings/ContentAndMediaSettings.tsx:170
 msgid "Enable trending topics"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:155
-#: src/screens/Settings/ContentAndMediaSettings.tsx:169
+#: src/screens/Settings/ContentAndMediaSettings.tsx:177
+#: src/screens/Settings/ContentAndMediaSettings.tsx:191
 msgid "Enable trending videos in your Discover feed"
 msgstr ""
 
@@ -4897,8 +4902,8 @@ msgstr "Export my profile data"
 msgid "External links"
 msgstr "External links"
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:86
-#: src/screens/Settings/ContentAndMediaSettings.tsx:89
+#: src/screens/Settings/ContentAndMediaSettings.tsx:93
+#: src/screens/Settings/ContentAndMediaSettings.tsx:96
 msgid "External media"
 msgstr ""
 
@@ -5624,8 +5629,8 @@ msgstr "Following {displayName}"
 msgid "Following {handle}"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:78
-#: src/screens/Settings/ContentAndMediaSettings.tsx:81
+#: src/screens/Settings/ContentAndMediaSettings.tsx:85
+#: src/screens/Settings/ContentAndMediaSettings.tsx:88
 msgid "Following feed preferences"
 msgstr ""
 
@@ -6276,8 +6281,8 @@ msgstr ""
 msgid "Hide this reply?"
 msgstr ""
 
-#: src/components/Post/Translated/index.tsx:213
-#: src/components/Post/Translated/index.tsx:347
+#: src/components/Post/Translated/index.tsx:235
+#: src/components/Post/Translated/index.tsx:369
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:546
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:548
 msgid "Hide translation"
@@ -7490,8 +7495,8 @@ msgstr ""
 msgid "Make sure this is where you intend to go!"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:62
-#: src/screens/Settings/ContentAndMediaSettings.tsx:65
+#: src/screens/Settings/ContentAndMediaSettings.tsx:69
+#: src/screens/Settings/ContentAndMediaSettings.tsx:72
 msgid "Manage saved feeds"
 msgstr ""
 
@@ -11095,7 +11100,7 @@ msgstr ""
 msgid "Select the {emojiName} emoji as your avatar"
 msgstr ""
 
-#: src/components/Post/Translated/index.tsx:443
+#: src/components/Post/Translated/index.tsx:465
 msgid "Select the source language"
 msgstr "Select the source language"
 
@@ -13075,8 +13080,8 @@ msgstr "Thread numbering"
 msgid "Thread options"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:70
-#: src/screens/Settings/ContentAndMediaSettings.tsx:73
+#: src/screens/Settings/ContentAndMediaSettings.tsx:77
+#: src/screens/Settings/ContentAndMediaSettings.tsx:80
 msgid "Thread preferences"
 msgstr ""
 
@@ -13141,8 +13146,8 @@ msgid "Toggles the sound"
 msgstr ""
 
 #: src/components/dialogs/nuxs/AdminContactAnnouncement.tsx:46
-msgid "Tôi là quản trị viên của Railway Social"
-msgstr "Tôi là quản trị viên của Railway Social"
+msgid "Tôi là quản trị viên của Parley"
+msgstr "Tôi là quản trị viên của Parley"
 
 #: src/components/contacts/screens/VerifyNumber.tsx:127
 msgid "Too many attempts. Please wait a few minutes and try again."
@@ -13175,18 +13180,18 @@ msgstr ""
 
 #: src/components/dms/MessageContextMenu.tsx:189
 #: src/components/dms/MessageContextMenu.tsx:192
-#: src/components/Post/Translated/index.tsx:147
-#: src/components/Post/Translated/index.tsx:154
+#: src/components/Post/Translated/index.tsx:169
+#: src/components/Post/Translated/index.tsx:176
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:557
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:563
 msgid "Translate"
 msgstr ""
 
-#: src/components/Post/Translated/index.tsx:323
+#: src/components/Post/Translated/index.tsx:345
 msgid "Translated"
 msgstr "Translated"
 
-#: src/components/Post/Translated/index.tsx:110
+#: src/components/Post/Translated/index.tsx:132
 msgid "Translating"
 msgstr "Translating"
 
@@ -13264,8 +13269,8 @@ msgstr ""
 msgid "Try again in a moment."
 msgstr "Try again in a moment."
 
-#: src/components/Post/Translated/index.tsx:226
-#: src/components/Post/Translated/index.tsx:239
+#: src/components/Post/Translated/index.tsx:248
+#: src/components/Post/Translated/index.tsx:261
 msgid "Try Google Translate"
 msgstr "Try Google Translate"
 
@@ -13712,8 +13717,8 @@ msgstr ""
 msgid "Use in-app browser"
 msgstr ""
 
-#: src/screens/Settings/ContentAndMediaSettings.tsx:104
-#: src/screens/Settings/ContentAndMediaSettings.tsx:110
+#: src/screens/Settings/ContentAndMediaSettings.tsx:111
+#: src/screens/Settings/ContentAndMediaSettings.tsx:117
 msgid "Use in-app browser to open links"
 msgstr ""
 
@@ -15292,8 +15297,8 @@ msgstr "Your hosting provider is detected automatically from the username you en
 
 #: src/Navigation.tsx:487
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
-#: src/screens/Settings/ContentAndMediaSettings.tsx:94
-#: src/screens/Settings/ContentAndMediaSettings.tsx:97
+#: src/screens/Settings/ContentAndMediaSettings.tsx:101
+#: src/screens/Settings/ContentAndMediaSettings.tsx:104
 #: src/screens/Settings/InterestsSettings.tsx:50
 msgid "Your interests"
 msgstr ""
