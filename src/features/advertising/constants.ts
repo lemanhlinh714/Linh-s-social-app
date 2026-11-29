@@ -7,11 +7,6 @@ export type SidebarAd = {
   id: string
   title?: string
   description?: string
-  targetUrl?: string
+  imagePath: string
+  targetUrl: string
 }
-
-export const SIDEBAR_ADS: SidebarAd[] = [
-  {
-    id: 'placeholder',
-  },
-]
