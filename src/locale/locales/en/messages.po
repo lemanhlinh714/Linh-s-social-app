@@ -7127,7 +7127,7 @@ msgstr ""
 msgid "Let's go!"
 msgstr ""
 
-#: src/features/advertising/SidebarAdBanner.tsx:30
+#: src/features/advertising/SidebarAdBanner.tsx:88
 msgid "Liên hệ để book quảng cáo"
 msgstr "Liên hệ để book quảng cáo"
 
@@ -9765,7 +9765,7 @@ msgstr ""
 msgid "QR code saved to your camera roll!"
 msgstr ""
 
-#: src/features/advertising/SidebarAdBanner.tsx:29
+#: src/features/advertising/SidebarAdBanner.tsx:87
 msgid "Quảng cáo"
 msgstr "Quảng cáo"
 
