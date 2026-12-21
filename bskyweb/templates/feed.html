@@ -2,15 +2,15 @@
 
 {% block head_title %}
 {%- if feedView -%}
-  {{ feedView.DisplayName }} by @{{ feedView.Creator.Handle }} | Parley Feed
+  {{ feedView.DisplayName }} by @{{ feedView.Creator.Handle }} | unit13 Social Feed
 {%- else -%}
-  Parley
+  unit13
 {%- endif -%}
 {% endblock %}
 
 {% block html_head_extra -%}
 {%- if feedView -%}
-  <meta property="og:site_name" content="Parley">
+  <meta property="og:site_name" content="unit13 Social">
   <meta property="og:type" content="website">
   {%- if requestURI %}
   <meta property="og:url" content="{{ requestURI }}">

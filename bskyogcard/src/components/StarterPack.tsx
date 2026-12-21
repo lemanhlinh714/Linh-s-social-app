@@ -149,7 +149,8 @@ export function StarterPack(props: {
             justifyContent: 'center',
             padding: '30px 30px 10px',
           }}>
-          on <Dandelion width="65" style={{margin: '-7px 10px 0'}} /> Parley
+          on <Dandelion width="65" style={{margin: '-7px 10px 0'}} /> unit13
+          Social
         </div>
       </div>
     </div>

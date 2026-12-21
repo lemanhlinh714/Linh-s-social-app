@@ -5,8 +5,8 @@ const path = require('node:path')
 const {withDangerousMod} = require('@expo/config-plugins')
 
 const APP_NAMES = [
-  {locale: 'en', name: 'Parley'},
-  {locale: 'vi', name: 'Parley'},
+  {locale: 'en', name: 'unit13 Social'},
+  {locale: 'vi', name: 'unit13 Social'},
 ]
 
 module.exports = function withLocalizedAppNames(config) {
