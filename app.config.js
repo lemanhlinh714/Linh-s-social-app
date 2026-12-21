@@ -31,8 +31,6 @@ module.exports = function (_config) {
     ...(IS_DEV || IS_TESTFLIGHT ? [] : []),
   ]
 
-  const UPDATES_ENABLED = IS_TESTFLIGHT || IS_PRODUCTION
-
   const USE_SENTRY = Boolean(process.env.SENTRY_AUTH_TOKEN)
 
   const IOS_ICON_FILE =
@@ -45,9 +43,9 @@ module.exports = function (_config) {
   return {
     expo: {
       version: VERSION,
-      name: 'Parley',
-      slug: 'parley',
-      scheme: 'parley',
+      name: 'unit13 Social',
+      slug: 'unit13',
+      scheme: 'unit13',
       owner: 'lelinh1',
       runtimeVersion: {
         policy: 'appVersion',
@@ -57,7 +55,7 @@ module.exports = function (_config) {
       primaryColor: '#000000',
       ios: {
         supportsTablet: false,
-        bundleIdentifier: 'xyz.blueskyweb.app',
+        bundleIdentifier: 'xyz.unit13.vn',
         appleTeamId: process.env.EXPO_APPLE_TEAM_ID,
         config: {
           usesNonExemptEncryption: false,
@@ -75,7 +73,7 @@ module.exports = function (_config) {
             'Used to save images to your library.',
           NSPhotoLibraryUsageDescription:
             'Used for profile pictures, posts, and other kinds of content',
-          CFBundleSpokenName: 'Parley',
+          CFBundleSpokenName: 'unit13 Social',
           CFBundleLocalizations: [
             'en',
             'an',
@@ -192,7 +190,7 @@ module.exports = function (_config) {
           backgroundColor: '#082947',
         },
         googleServicesFile: './google-services.json',
-        package: 'xyz.blueskyweb.app',
+        package: 'xyz.unit13.vn',
         intentFilters: [
           {
             action: 'VIEW',
@@ -219,18 +217,7 @@ module.exports = function (_config) {
         favicon: './assets/favicon.png',
       },
       updates: {
-        url: 'https://updates.bsky.app/manifest',
-        enabled: UPDATES_ENABLED,
-        fallbackToCacheTimeout: 30000,
-        codeSigningCertificate: UPDATES_ENABLED
-          ? './code-signing/certificate.pem'
-          : undefined,
-        codeSigningMetadata: UPDATES_ENABLED
-          ? {
-              keyid: 'main',
-              alg: 'rsa-v1_5-sha256',
-            }
-          : undefined,
+        enabled: false,
         checkAutomatically: 'NEVER',
       },
       plugins: [
@@ -419,7 +406,7 @@ module.exports = function (_config) {
           'expo-contacts',
           {
             contactsPermission:
-              'I agree to allow Bluesky to use my contacts for friend discovery until I opt out.',
+              'I agree to allow unit13 Social to use my contacts for friend discovery until I opt out.',
           },
         ],
       ],
