@@ -13146,8 +13146,8 @@ msgid "Toggles the sound"
 msgstr ""
 
 #: src/components/dialogs/nuxs/AdminContactAnnouncement.tsx:46
-msgid "Tôi là quản trị viên của Parley"
-msgstr "Tôi là quản trị viên của Parley"
+msgid "Tôi là quản trị viên của unit13 Social"
+msgstr "Tôi là quản trị viên của unit13 Social"
 
 #: src/components/contacts/screens/VerifyNumber.tsx:127
 msgid "Too many attempts. Please wait a few minutes and try again."
