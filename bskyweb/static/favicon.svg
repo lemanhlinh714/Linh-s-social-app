@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 237 260" width="237" height="260">
-  <g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <rect width="260" height="260" fill="#173F46" />
+  <g transform="translate(15 0)">
     <g fill="none" stroke="#F0F066" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round">
       <!-- Đẩy điểm gốc từ Y=211 xuống Y=255 để kéo dài thân chính -->
       <path d="M95 255 L95 165" />

@@ -6,6 +6,7 @@ import {useLingui} from '@lingui/react'
 import {Trans} from '@lingui/react/macro'
 import {differenceInSeconds} from 'date-fns'
 
+import {getBrandName} from '#/lib/brand'
 import {HITSLOP_10} from '#/lib/constants'
 import {useGetTimeAgo} from '#/lib/hooks/useTimeAgo'
 import {sanitizeDisplayName} from '#/lib/strings/display-names'
@@ -80,7 +81,7 @@ function DialogInner({
   now: number
 }) {
   const control = Dialog.useDialogContext()
-  const {_} = useLingui()
+  const {_, i18n} = useLingui()
   const t = useTheme()
   const moderationOpts = useModerationOpts()
   const {currentAccount} = useSession()
@@ -98,22 +99,23 @@ function DialogInner({
 
   const getJoinMessage = () => {
     const timeAgoString = timeAgo(createdAt, now, {format: 'long'})
+    const appName = getBrandName(i18n.locale)
 
     if (isMe) {
       if (profile.joinedViaStarterPack) {
         return _(
-          msg`You joined Bluesky using a starter pack ${timeAgoString} ago`,
+          msg`You joined ${appName} using a starter pack ${timeAgoString} ago`,
         )
       } else {
-        return _(msg`You joined Bluesky ${timeAgoString} ago`)
+        return _(msg`You joined ${appName} ${timeAgoString} ago`)
       }
     } else {
       if (profile.joinedViaStarterPack) {
         return _(
-          msg`${profileName} joined Bluesky using a starter pack ${timeAgoString} ago`,
+          msg`${profileName} joined ${appName} using a starter pack ${timeAgoString} ago`,
         )
       } else {
-        return _(msg`${profileName} joined Bluesky ${timeAgoString} ago`)
+        return _(msg`${profileName} joined ${appName} ${timeAgoString} ago`)
       }
     }
   }
@@ -139,7 +141,11 @@ function DialogInner({
             />
           </View>
           <Text style={[a.font_semi_bold, a.text_xl]}>
-            {isMe ? <Trans>Welcome, friend!</Trans> : <Trans>Say hello!</Trans>}
+            {isMe ? (
+              <Trans>Welcome to {getBrandName(i18n.locale)}!</Trans>
+            ) : (
+              <Trans>Say hello!</Trans>
+            )}
           </Text>
         </View>
         <Text style={[a.text_md, a.text_center, a.leading_snug]}>

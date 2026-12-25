@@ -20,6 +20,16 @@ export type ExternalLinkBrand =
   | 'tumblr'
   | 'snapchat'
   | 'whatsapp'
+  | 'linktree'
+  | 'bento'
+  | 'carrd'
+  | 'patreon'
+  | 'paypal'
+  | 'messenger'
+  | 'line'
+  | 'kakaotalk'
+  | 'grab'
+  | 'viber'
   | 'generic'
 
 export function getExternalLinkBrand(url: string): ExternalLinkBrand {
@@ -96,6 +106,36 @@ export function getExternalLinkBrand(url: string): ExternalLinkBrand {
     if (hostname === 'whatsapp.com' || hostname === 'wa.me') {
       return 'whatsapp'
     }
+    if (hostname === 'linktr.ee' || hostname.endsWith('.linktr.ee')) {
+      return 'linktree'
+    }
+    if (hostname === 'bento.me' || hostname.endsWith('.bento.me')) {
+      return 'bento'
+    }
+    if (hostname === 'carrd.co' || hostname.endsWith('.carrd.co')) {
+      return 'carrd'
+    }
+    if (hostname === 'patreon.com' || hostname.endsWith('.patreon.com')) {
+      return 'patreon'
+    }
+    if (hostname === 'paypal.com' || hostname.endsWith('.paypal.com')) {
+      return 'paypal'
+    }
+    if (hostname === 'messenger.com' || hostname === 'm.me') {
+      return 'messenger'
+    }
+    if (hostname === 'line.me' || hostname === 'lin.ee') {
+      return 'line'
+    }
+    if (hostname === 'kakaotalk.com' || hostname === 'kakao.com') {
+      return 'kakaotalk'
+    }
+    if (hostname === 'grab.com' || hostname.endsWith('.grab.com')) {
+      return 'grab'
+    }
+    if (hostname === 'viber.com' || hostname === 'vb.me') {
+      return 'viber'
+    }
     if (
       hostname === 'shopee.vn' ||
       hostname === 'shopee.com' ||
@@ -109,12 +149,31 @@ export function getExternalLinkBrand(url: string): ExternalLinkBrand {
     // does not provide a brand mark yet; the renderer will use the fallback.
     if (
       hostname === 'lazada.vn' ||
+      hostname.endsWith('.lazada.vn') ||
       hostname === 'tiki.vn' ||
+      hostname.endsWith('.tiki.vn') ||
       hostname === 'sendo.vn' ||
+      hostname.endsWith('.sendo.vn') ||
       hostname === 'chotot.com' ||
-      hostname === 'grab.com' ||
+      hostname.endsWith('.chotot.com') ||
       hostname === 'momo.vn' ||
-      hostname === 'vnpay.vn'
+      hostname.endsWith('.momo.vn') ||
+      hostname === 'vnpay.vn' ||
+      hostname.endsWith('.vnpay.vn') ||
+      hostname === 'beacons.ai' ||
+      hostname.endsWith('.beacons.ai') ||
+      hostname === 'bio.link' ||
+      hostname.endsWith('.bio.link') ||
+      hostname === 'solo.to' ||
+      hostname.endsWith('.solo.to') ||
+      hostname === 'lnkbio.co' ||
+      hostname.endsWith('.lnkbio.co') ||
+      hostname === 'stan.store' ||
+      hostname.endsWith('.stan.store') ||
+      hostname === 'taplink.cc' ||
+      hostname.endsWith('.taplink.cc') ||
+      hostname === 'hoo.be' ||
+      hostname.endsWith('.hoo.be')
     ) {
       return 'generic'
     }
