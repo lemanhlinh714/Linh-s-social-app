@@ -20,7 +20,7 @@ export function ProfileMetadata({did}: {did: string}) {
   if (!data || (!data.location && links.length === 0)) return null
 
   return (
-    <View style={[a.flex_row, a.flex_wrap, a.gap_md]}>
+    <View style={[a.gap_sm]}>
       {data.location && (
         <View style={[a.flex_row, a.align_center, a.gap_xs]}>
           <PinLocation
@@ -33,33 +33,37 @@ export function ProfileMetadata({did}: {did: string}) {
           </Text>
         </View>
       )}
-      {links.map(link => {
-        const url = link.url.trim()
-        const name = link.label.trim() || url
+      {links.length > 0 && (
+        <View style={[a.flex_row, a.flex_wrap, a.gap_md]}>
+          {links.map(link => {
+            const url = link.url.trim()
+            const name = link.label.trim() || url
 
-        return (
-          <Link
-            key={`${name}:${url}`}
-            to={url}
-            label={_(msg`Open ${name}`)}
-            style={[a.self_start]}>
-            {({hovered}) => (
-              <View style={[a.flex_row, a.align_center, a.gap_xs]}>
-                <ExternalLinkIcon url={url} />
-                <Text
-                  style={[
-                    a.text_sm,
-                    t.atoms.text_contrast_medium,
-                    hovered && a.underline,
-                  ]}
-                  numberOfLines={1}>
-                  {name}
-                </Text>
-              </View>
-            )}
-          </Link>
-        )
-      })}
+            return (
+              <Link
+                key={`${name}:${url}`}
+                to={url}
+                label={_(msg`Open ${name}`)}
+                style={[a.self_start]}>
+                {({hovered}) => (
+                  <View style={[a.flex_row, a.align_center, a.gap_xs]}>
+                    <ExternalLinkIcon url={url} />
+                    <Text
+                      style={[
+                        a.text_sm,
+                        t.atoms.text_contrast_medium,
+                        hovered && a.underline,
+                      ]}
+                      numberOfLines={1}>
+                      {name}
+                    </Text>
+                  </View>
+                )}
+              </Link>
+            )
+          })}
+        </View>
+      )}
     </View>
   )
 }
