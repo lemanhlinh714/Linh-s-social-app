@@ -759,13 +759,13 @@ msgstr ""
 msgid "{numMatches, plural, one {# contact found} other {# contacts found}}"
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:116
-msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr ""
+#: src/components/NewskieDialog.tsx:118
+msgid "{profileName} joined {appName} {timeAgoString} ago"
+msgstr "{profileName} joined {appName} {timeAgoString} ago"
 
-#: src/components/NewskieDialog.tsx:113
-msgid "{profileName} joined Bluesky using a starter pack {timeAgoString} ago"
-msgstr ""
+#: src/components/NewskieDialog.tsx:115
+msgid "{profileName} joined {appName} using a starter pack {timeAgoString} ago"
+msgstr "{profileName} joined {appName} using a starter pack {timeAgoString} ago"
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -3045,8 +3045,8 @@ msgstr ""
 #: src/components/dms/InitiateChatFlow.tsx:670
 #: src/components/intents/GroupChatJoinDialog.tsx:251
 #: src/components/intents/GroupChatJoinDialog.tsx:286
-#: src/components/NewskieDialog.tsx:170
 #: src/components/NewskieDialog.tsx:176
+#: src/components/NewskieDialog.tsx:182
 #: src/components/ProgressGuide/FollowDialog.tsx:456
 #: src/components/StarterPack/Wizard/WizardEditListDialog.tsx:119
 #: src/components/StarterPack/Wizard/WizardEditListDialog.tsx:125
@@ -8122,7 +8122,7 @@ msgstr ""
 msgid "New to Bluesky? <0>Sign up</0>"
 msgstr "New to Bluesky? <0>Sign up</0>"
 
-#: src/components/NewskieDialog.tsx:123
+#: src/components/NewskieDialog.tsx:125
 msgid "New user info dialog"
 msgstr ""
 
@@ -8708,7 +8708,7 @@ msgstr "Oops, this profile doesn't exist. Try scanning another one."
 msgid "Oops!"
 msgstr ""
 
-#: src/screens/Profile/Header/ProfileMetadata.tsx:44
+#: src/screens/Profile/Header/ProfileMetadata.tsx:46
 msgid "Open {name}"
 msgstr "Open {name}"
 
@@ -10729,7 +10729,7 @@ msgstr ""
 msgid "Saved to your feeds"
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:142
+#: src/components/NewskieDialog.tsx:147
 #: src/view/com/notifications/NotificationFeedItem.tsx:937
 #: src/view/com/notifications/NotificationFeedItem.tsx:945
 msgid "Say hello!"
@@ -13028,7 +13028,7 @@ msgstr ""
 msgid "This user is included in the <0>{0}</0> list which you have muted."
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:50
+#: src/components/NewskieDialog.tsx:51
 msgid "This user is new here. Press for more info about when they joined."
 msgstr ""
 
@@ -14462,9 +14462,10 @@ msgstr ""
 msgid "Welcome back!"
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:142
-msgid "Welcome, friend!"
-msgstr ""
+#. placeholder {0}: getBrandName(i18n.locale)
+#: src/components/NewskieDialog.tsx:145
+msgid "Welcome to {0}!"
+msgstr "Welcome to {0}!"
 
 #: src/screens/Onboarding/StepInterests/index.tsx:98
 msgid "What are your interests?"
@@ -14946,13 +14947,13 @@ msgstr ""
 msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for emails to reach your inbox. Please consider waiting a few minutes before trying again."
 msgstr ""
 
-#: src/components/NewskieDialog.tsx:108
-msgid "You joined Bluesky {timeAgoString} ago"
-msgstr ""
+#: src/components/NewskieDialog.tsx:110
+msgid "You joined {appName} {timeAgoString} ago"
+msgstr "You joined {appName} {timeAgoString} ago"
 
-#: src/components/NewskieDialog.tsx:105
-msgid "You joined Bluesky using a starter pack {timeAgoString} ago"
-msgstr ""
+#: src/components/NewskieDialog.tsx:107
+msgid "You joined {appName} using a starter pack {timeAgoString} ago"
+msgstr "You joined {appName} using a starter pack {timeAgoString} ago"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
 msgid "You may appeal non-self labels if you feel they were placed in error."
